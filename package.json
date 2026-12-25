@@ -35,7 +35,7 @@
     "eslint-config-next": "16.5.3",
     "prettier": "^3.10.3",
     "tailwindcss": "^4",
-    "typescript": "^6"
+    "typescript": "^7"
   },
   "engines": {
     "node": "26.x"
